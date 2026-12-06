@@ -2,7 +2,7 @@
 
 ## Software Engineer | React.js | Next.js | TypeScript | Node.js | AWS
 
-I'm a Frontend Software Engineer with **4.5+ years of experience** building enterprise web applications using React.js, Next.js, JavaScript, TypeScript and AWS.
+I'm a Software Engineer with **4.5+ years of experience** building enterprise web applications using React.js, Next.js, JavaScript, TypeScript, Node.js & AWS.
 
 I have worked on enterprise customer portals, Salesforce-integrated platforms, blockchain applications, payment gateway integrations and cloud-based solutions. My primary focus is building scalable, maintainable and user-friendly frontend applications.
 
