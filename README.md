@@ -1,6 +1,6 @@
 # Hi, I'm Vaibhav Kumar 👋
 
-## Frontend Software Engineer | React.js | Next.js | TypeScript | AWS | Salesforce
+## Software Engineer | React.js | Next.js | TypeScript | Node.js | AWS
 
 I'm a Frontend Software Engineer with **4.5+ years of experience** building enterprise web applications using React.js, Next.js, JavaScript, TypeScript and AWS.
 
